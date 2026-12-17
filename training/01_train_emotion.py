@@ -83,7 +83,7 @@ for epoch in range(EMOTION_EPOCHS):
                         padding=True, return_tensors="pt").to(device)
     labels = torch.tensor(y_train[idx], dtype=torch.float32).to(device)
     with torch.autocast(device_type=device, dtype=torch.float16, enabled=use_amp):
-        logits = model(**enc).logits()
+        logits = model(**enc).logits
     loss = loss_fn(logits.float(), labels())
     optimizer.zero_grad()
     scaler.scale(loss).backward()
