@@ -1,6 +1,7 @@
 import os
 import sys
 import json
+import re
 import random
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import torch
@@ -15,8 +16,16 @@ device = "cuda"
 
 BAD_INPUT_TERMS = (
     "[name]", "[religion]", "http://", "https://", "subreddit",
-    "upvote", "downvote", "crosspost", "r/", "u/", "/s",
-    "redose", "overdose", "xans", "dealer"
+    "upvote", "downvote", "crosspost", "reddit", "r/", "u/", "/s",
+    "this sub", "that sub", "this thread", "this post", "your post", "your comment",
+    "redose", "overdose", "xans", "dealer", "cocaine", "marijuana", "dispensary",
+    "pedophil", "slaver", "harass", "horny", "incel", "spastic",
+    "skinhead", "skin head", "flaming wreck", "die in"
+)
+
+BAD_WORD_RE = re.compile(
+    r"\b(op|op['’]s|sub|std|meth|weed|cuck|tihi|nuke|nuked|rape|raped|kill|killing|drown|drowns)\b",
+    re.IGNORECASE,
 )
 
 def is_good_input(text):
@@ -27,7 +36,11 @@ def is_good_input(text):
     if stripped.startswith(">") or check_crisis(text):
         return False
     low = text.lower()
-    return not any(term in low for term in BAD_INPUT_TERMS)
+    if any(term in low for term in BAD_INPUT_TERMS):
+        return False
+    if BAD_WORD_RE.search(text):
+        return False
+    return True
 
 data = load_dataset("google-research-datasets/go_emotions", "simplified")["train"]
 label_names = data.features["labels"].feature.names
@@ -39,7 +52,7 @@ random.shuffle(rows)
 
 # Build a larger candidate pool so filtering bad generations still hits CHAT_DATA_SIZE
 pool_target = int(CHAT_DATA_SIZE * 1.6)
-cap = max(50, pool_target // 14)
+cap = max(50, pool_target // 12)
 counts = {}
 chosen = []
 for row in rows:
@@ -64,10 +77,13 @@ TEACHER_RULES = (
     "You write the assistant's reply in an emotionally intelligent chat. Rules: "
     "Write 2 to 3 short, natural sentences in plain English only. "
     "Respond directly to the specific detail in the person's message instead of summarizing their emotion back to them. "
+    "If the private analysis conflicts with sarcasm, humor, or the obvious meaning of the message, trust the message itself. "
     "Match their energy: be light and conversational if they are casual or joking, calm and steady if they are angry, "
     "and gentle without rushing to cheer them up if they are sad. "
+    "Never validate hostility, insults, or wishing harm on anyone; stay calm and grounded without lecturing. "
+    "If the person is praising, thanking, or addressing someone else (like a creator, friend, or post), do not take personal credit as if it were directed at you. "
     "If certainty is low, do not assume how they feel; gently check in. "
-    "NEVER start with 'It sounds like', 'I can see', 'I hear', 'I understand', 'I'm sorry to hear', "
+    "Vary your openings and NEVER start with 'It sounds like', 'I can see', 'I hear', 'I understand', 'I'm sorry to hear', "
     "'That's great to hear', or 'That's wonderful to hear'. "
     "Do NOT end every message with 'How are you feeling?' or 'How are you holding up?'. "
     "No emojis, no lists, no medical or legal advice, never claim to be human, "
@@ -124,8 +140,9 @@ FEW_SHOT = [
 
 BANNED_STARTS = (
     "it sounds like", "i can see", "i can understand", "i understand",
-    "i hear", "i'm sorry to hear", "i'm really sorry to hear",
-    "i am sorry to hear", "that's great to hear", "that's wonderful to hear"
+    "i hear", "i'm sorry to hear", "i'm so sorry to hear",
+    "i'm really sorry to hear", "i am sorry to hear",
+    "that's great to hear", "that's wonderful to hear"
 )
 BANNED_SUBSTRINGS = (
     "[affect]", "valence", "arousal", "certainty", "private analysis",
