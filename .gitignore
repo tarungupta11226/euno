@@ -1,0 +1,6 @@
+venv/
+models/
+data/
+space_build/
+__pycache__/
+.cache/
