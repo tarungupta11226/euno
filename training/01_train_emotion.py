@@ -57,7 +57,7 @@ def get_logits(texts, batch_size=128):
                         padding=True, return_tensors="pt").to(device)
         with torch.no_grad():
             with torch.autocast(device_type=device, dtype=torch.float16, enabled=use_amp):
-                logits = model(**enc).logits()
+                logits = model(**enc).logits
         chunks.append(logits.float().cpu().numpy())
     return np.concatenate(chunks)
 
@@ -81,28 +81,27 @@ for epoch in range(EMOTION_EPOCHS):
         idx = order[start:start + EMOTION_BATCH]
         enc = tokenizer([train_texts[i] for i in idx], truncation=True, max_length=64,
                         padding=True, return_tensors="pt").to(device)
-    labels = torch.tensor(y_train[idx], dtype=torch.float32).to(device)
-    with torch.autocast(device_type=device, dtype=torch.float16, enabled=use_amp):
-        logits = model(**enc).logits
-    loss = loss_fn(logits.float(), labels())
-    optimizer.zero_grad()
-    scaler.scale(loss).backward()
-    scaler.unsafe_(optimizer)
-    torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-    scaler.step(optimizer)
-    scaler.update()
-    scheduler.step()
-    if step % 200 == 0:
-        print("epoch", epoch + 1, "step", step, "/", steps_per_epoch, "loss", round(loss.item(), 4))
-val_probs = sigmoid(get_logits(val_texts))
-val_f1 = f1_score(y_val, predict_labels(val_probs, 0.3), average="macro", zero_division=0)
-print("=== epoch", epoch + 1, "val macro-F1 (threshold 0.3):", round(val_f1, 4))
-if val_f1 > best_val:
-    best_val = val_f1
-    model.save_pretrained(EMOTION_DIR)
-    tokenizer.save_pretrained(EMOTION_DIR)
-    print("saved best model")
-
+        labels = torch.tensor(y_train[idx], dtype=torch.float32).to(device)
+        with torch.autocast(device_type=device, dtype=torch.float16, enabled=use_amp):
+            logits = model(**enc).logits
+        loss = loss_fn(logits.float(), labels)
+        optimizer.zero_grad()
+        scaler.scale(loss).backward()
+        scaler.unscale_(optimizer)
+        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        scaler.step(optimizer)
+        scaler.update()
+        scheduler.step()
+        if step % 200 == 0:
+            print("epoch", epoch + 1, "step", step, "/", steps_per_epoch, "loss", round(loss.item(), 4))
+    val_probs = sigmoid(get_logits(val_texts))
+    val_f1 = f1_score(y_val, predict_labels(val_probs, 0.3), average="macro", zero_division=0)
+    print("=== epoch", epoch + 1, "val macro-F1 (threshold 0.3):", round(val_f1, 4))
+    if val_f1 > best_val:
+        best_val = val_f1
+        model.save_pretrained(EMOTION_DIR)
+        tokenizer.save_pretrained(EMOTION_DIR)
+        print("saved best model")
 
 model = AutoModelForSequenceClassification.from_pretrained(EMOTION_DIR).to(device)
 val_logits = get_logits(val_texts)
@@ -110,7 +109,7 @@ test_logits = get_logits(test_texts)
 
 best_temp = 1.0
 best_loss = 999.0
-for temperature in np.arrange(0.5, 3.01, 0.1):
+for temperature in np.arange(0.5, 3.01, 0.1):
     loss_value = bce(val_logits, y_val, temperature)
     if loss_value < best_loss:
         best_loss = loss_value
@@ -122,8 +121,8 @@ test_probs_raw = sigmoid(test_logits)
 test_probs = sigmoid(test_logits / best_temp)
 
 best_threshold = 0.3
-best_score = 0.3
-for threshold in np.arrange(0.1, 0.71, 0.05):
+best_score = 0.0
+for threshold in np.arange(0.1, 0.71, 0.05):
     score = f1_score(y_val, predict_labels(val_probs, threshold), average="macro", zero_division=0)
     if score > best_score:
         best_score = score
@@ -137,7 +136,7 @@ macro_7 = f1_score(to_ekman(y_test, label_names), to_ekman(test_preds, label_nam
 
 uncertainty = np.array([normalized_entropy(p) for p in test_probs])
 top1 = test_probs.argmax(axis=1)
-top1_correct = y_test[np.arrange(len(top1)), top1] == 1
+top1_correct = y_test[np.arange(len(top1)), top1] == 1
 auroc = roc_auc_score((~top1_correct).astype(int), uncertainty)
 confident_half = np.argsort(uncertainty)[:len(uncertainty) // 2]
 
