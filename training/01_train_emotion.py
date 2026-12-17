@@ -47,7 +47,7 @@ model = AutoModelForSequenceClassification.from_pretrained(
     id2label={i: name for i, name in enumerate(label_names)},
     label2id={name: i for i, name in enumerate(label_names)}).to(device)
 num_params = sum(p.numel() for p in model.parameters())
-print("Parameters:", round(num_params / 1e6, 1) "M")
+print("Parameters:", round(num_params / 1e6, 1), "M")
 
 def get_logits(texts, batch_size=128):
     model.eval()

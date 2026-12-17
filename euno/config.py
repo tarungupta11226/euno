@@ -13,7 +13,7 @@ EMOTION_BATCH = 32
 EMOTION_SOFT_LABELS = False
 
 CHAT_BASE = "Qwen/Qwen2.5-1.5B-Instruct"
-TEACHER = "Qwen/Qwen-2.5-7B-Instruct"
+TEACHER = "Qwen/Qwen2.5-7B-Instruct"
 CHAT_DIR = "models/euno-1-chat-lora"
 CHAT_DATA_FILE = "data/chat_data.jsonl"
 CHAT_DATA_SIZE = 4000
