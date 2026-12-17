@@ -65,14 +65,14 @@ def bce(logits, y, temperature):
     p = np.clip(sigmoid(logits / temperature), 1e-7, 1 - 1e-7)
     return float(-(y * np.log(p) + (1 - y) * np.log(1 - p)).mean())
 
-optimizer = torch.optim.Adam(model.parameters(), lr=EMOTION_LR, weight_decay=0.01)
+optimizer = torch.optim.AdamW(model.parameters(), lr=EMOTION_LR, weight_decay=0.01)
 steps_per_epoch = (len(train_texts) + EMOTION_BATCH - 1) // EMOTION_BATCH
 total_steps = steps_per_epoch * EMOTION_EPOCHS
 scheduler = get_linear_schedule_with_warmup(optimizer, int(0.06 * total_steps), total_steps)
 scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
 loss_fn = torch.nn.BCEWithLogitsLoss()
 os.makedirs(EMOTION_DIR, exist_ok=True)
-best_val = 0.0
+best_val = -1.0
 
 for epoch in range(EMOTION_EPOCHS):
     model.train()
@@ -89,9 +89,11 @@ for epoch in range(EMOTION_EPOCHS):
         scaler.scale(loss).backward()
         scaler.unscale_(optimizer)
         torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        scale_before = scaler.get_scale()
         scaler.step(optimizer)
         scaler.update()
-        scheduler.step()
+        if scaler.get_scale() >= scale_before:
+            scheduler.step()
         if step % 200 == 0:
             print("epoch", epoch + 1, "step", step, "/", steps_per_epoch, "loss", round(loss.item(), 4))
     val_probs = sigmoid(get_logits(val_texts))
@@ -152,6 +154,18 @@ results = {
     "uncertainty_error_auroc": float(auroc),
 }
 print(json.dumps(results, indent=2))
+
+sanity_texts = [
+    "I failed my exam and I feel awful",
+    "I'm so excited, I finally got the job!",
+    "This keeps breaking and I am furious",
+]
+sanity_probs = sigmoid(get_logits(sanity_texts) / best_temp)
+print("\nSanity check:")
+for text, p in zip(sanity_texts, sanity_probs):
+    top_idx = np.argsort(p)[::-1][:3]
+    top_str = ", ".join(f"{label_names[i]} ({p[i]:.2f})" for i in top_idx)
+    print(f"  {text} -> {top_str}")
 
 meta = {"label_names": label_names, "temperature": best_temp,
         "threshold": best_threshold, "results": results}

@@ -18,22 +18,44 @@ BAD_INPUT_TERMS = (
     "[name]", "[religion]", "http://", "https://", "subreddit",
     "upvote", "downvote", "crosspost", "reddit", "r/", "u/", "/s",
     "this sub", "that sub", "this thread", "this post", "your post", "your comment",
+    "post history", "n word", "cam model", "flaming wreck", "die in",
     "redose", "overdose", "xans", "dealer", "cocaine", "marijuana", "dispensary",
-    "pedophil", "slaver", "harass", "horny", "incel", "spastic",
-    "skinhead", "skin head", "flaming wreck", "die in"
+    "clonazolam", "pedophil", "slaver", "harass", "horny", "incel", "spastic",
+    "skinhead", "skin head", "racist", "vaseline", "booty call", "fuckboi"
 )
 
 BAD_WORD_RE = re.compile(
-    r"\b(op|op['’]s|sub|std|meth|weed|cuck|tihi|nuke|nuked|rape|raped|kill|killing|drown|drowns)\b",
+    r"\b(op|op['’]s|sub|std|meth|weed|cuck|tihi|nsfw|nuke|nuked|rape|raped|"
+    r"kill|killing|drown|drowns|stab|stabbing|needle|sex|asshole|dipshit)\b",
+    re.IGNORECASE,
+)
+
+FIRST_PERSON_RE = re.compile(
+    r"\b(i|i['’]m|i['’]ve|i['’]d|i['’]ll|my|me|myself)\b",
+    re.IGNORECASE,
+)
+
+DIRECT_REPLY_RE = re.compile(
+    r"^\s*(you|your|you['’]re|thanks|thank you|glad your|glad you|good luck)\b",
+    re.IGNORECASE,
+)
+
+PERSONA_BAIT_RE = re.compile(
+    r"\b(what state do you|where do you live|are you under|your age|your voice|"
+    r"your teeth|your username|your mom|your parents|your grandfather|your friend)\b",
     re.IGNORECASE,
 )
 
 def is_good_input(text):
     words = text.split()
-    if not (5 <= len(words) <= 60):
+    if not (6 <= len(words) <= 60):
         return False
     stripped = text.lstrip()
     if stripped.startswith(">") or check_crisis(text):
+        return False
+    if not FIRST_PERSON_RE.search(text):
+        return False
+    if DIRECT_REPLY_RE.search(text) or PERSONA_BAIT_RE.search(text):
         return False
     low = text.lower()
     if any(term in low for term in BAD_INPUT_TERMS):
@@ -52,17 +74,26 @@ random.shuffle(rows)
 
 # Build a larger candidate pool so filtering bad generations still hits CHAT_DATA_SIZE
 pool_target = int(CHAT_DATA_SIZE * 1.6)
-cap = max(50, pool_target // 12)
+cap = max(60, pool_target // 10)
 counts = {}
 chosen = []
-for row in rows:
+picked_idx = set()
+for idx, row in enumerate(rows):
     first = row["labels"][0]
     if counts.get(first, 0) >= cap:
         continue
     counts[first] = counts.get(first, 0) + 1
     chosen.append(row)
+    picked_idx.add(idx)
     if len(chosen) >= pool_target:
         break
+
+if len(chosen) < pool_target:
+    for idx, row in enumerate(rows):
+        if idx not in picked_idx:
+            chosen.append(row)
+            if len(chosen) >= pool_target:
+                break
 
 print("Selected candidate pool:", len(chosen), "target clean replies:", CHAT_DATA_SIZE)
 
@@ -82,6 +113,7 @@ TEACHER_RULES = (
     "and gentle without rushing to cheer them up if they are sad. "
     "Never validate hostility, insults, or wishing harm on anyone; stay calm and grounded without lecturing. "
     "If the person is praising, thanking, or addressing someone else (like a creator, friend, or post), do not take personal credit as if it were directed at you. "
+    "Never invent a human personal life (such as where you live, your age, driving, or having a body). "
     "If certainty is low, do not assume how they feel; gently check in. "
     "Vary your openings and NEVER start with 'It sounds like', 'I can see', 'I hear', 'I understand', 'I'm sorry to hear', "
     "'That's great to hear', or 'That's wonderful to hear'. "
@@ -146,7 +178,7 @@ BANNED_STARTS = (
 )
 BANNED_SUBSTRINGS = (
     "[affect]", "valence", "arousal", "certainty", "private analysis",
-    "how are you holding up"
+    "how are you holding up", "i live in"
 )
 
 def clean_reply(text):
