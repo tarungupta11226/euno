@@ -36,7 +36,7 @@ class EunoChat:
         state = session.core.update(probs)
         top = self.classifier.top_emotions(probs)
         header = make_header([name for name, p in top], state["blend_v"],
-                            state["blend_a"], state["certainty"])
+                             state["blend_a"], state["certainty"])
         system_text = SYSTEM_PROMPT
         if use_header:
             system_text = SYSTEM_PROMPT + AFFECT_INSTRUCTIONS + "\n" + header
@@ -50,10 +50,13 @@ class EunoChat:
 
     def generate_from_prompt(self, prompt, max_new_tokens=120):
         enc = self.tokenizer(prompt, return_tensors="pt").to(self.device)
+        pad_id = (self.tokenizer.pad_token_id
+                  if self.tokenizer.pad_token_id is not None
+                  else self.tokenizer.eos_token_id)
         with torch.no_grad():
             output = self.model.generate(
                 **enc, max_new_tokens=max_new_tokens, do_sample=True, temperature=0.7,
-                top_p=0.9, repetition_penalty=1.05, pad_token_id=self.tokenizer.pad_token_id)
+                top_p=0.9, repetition_penalty=1.08, pad_token_id=pad_id)
         new_tokens = output[0][enc["input_ids"].shape[1]:]
         return self.tokenizer.decode(new_tokens, skip_special_tokens=True).strip()
 
@@ -74,7 +77,7 @@ if __name__ == "__main__":
     print("euno-1 ready. Type 'quit' to exit.")
     while True:
         user_text = input("you> ")
-        if user_text.srip().lower() == "quit":
+        if user_text.strip().lower() == "quit":
             break
         result = chat.reply(user_text, session)
         print("euno>", result["reply"])
