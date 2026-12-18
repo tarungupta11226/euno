@@ -22,7 +22,7 @@ class EunoChat:
         model = AutoModelForCausalLM.from_pretrained(base_name).float()
         if use_lora:
             adapter_dir = get_model_dir(CHAT_DIR, CHAT_REPO)
-            model = PeftModel.from_pretrained(model, adapter_dir).merge_and_unload()
+            model = PeftModel.from_pretrained(model, adapter_dir, torch_device="cpu").merge_and_unload()
         self.model = model.to(self.device).eval()
 
     def new_session(self):

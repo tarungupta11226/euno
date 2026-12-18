@@ -1,0 +1,84 @@
+Device: cuda
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5554.10it/s]
+[transformers] [1mRobertaForSequenceClassification LOAD REPORT[0m from: FacebookAI/roberta-base
+Key                        | Status     | 
+---------------------------+------------+-
+lm_head.layer_norm.bias    | UNEXPECTED | 
+lm_head.dense.bias         | UNEXPECTED | 
+lm_head.layer_norm.weight  | UNEXPECTED | 
+lm_head.dense.weight       | UNEXPECTED | 
+lm_head.bias               | UNEXPECTED | 
+classifier.dense.bias      | MISSING    | 
+classifier.out_proj.weight | MISSING    | 
+classifier.out_proj.bias   | MISSING    | 
+classifier.dense.weight    | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Parameters: 124.7 M
+epoch 1 step 0 / 1357 loss 0.6979
+epoch 1 step 200 / 1357 loss 0.1761
+epoch 1 step 400 / 1357 loss 0.1349
+epoch 1 step 600 / 1357 loss 0.1249
+epoch 1 step 800 / 1357 loss 0.1198
+epoch 1 step 1000 / 1357 loss 0.1134
+epoch 1 step 1200 / 1357 loss 0.0904
+=== epoch 1 val macro-F1 (threshold 0.3): 0.3818
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.00s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.00s/it]
+saved best model
+epoch 2 step 0 / 1357 loss 0.1017
+epoch 2 step 200 / 1357 loss 0.0821
+epoch 2 step 400 / 1357 loss 0.095
+epoch 2 step 600 / 1357 loss 0.099
+epoch 2 step 800 / 1357 loss 0.0645
+epoch 2 step 1000 / 1357 loss 0.0761
+epoch 2 step 1200 / 1357 loss 0.0961
+=== epoch 2 val macro-F1 (threshold 0.3): 0.4589
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.83s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.83s/it]
+saved best model
+epoch 3 step 0 / 1357 loss 0.1035
+epoch 3 step 200 / 1357 loss 0.0863
+epoch 3 step 400 / 1357 loss 0.0644
+epoch 3 step 600 / 1357 loss 0.0829
+epoch 3 step 800 / 1357 loss 0.0813
+epoch 3 step 1000 / 1357 loss 0.0625
+epoch 3 step 1200 / 1357 loss 0.0681
+=== epoch 3 val macro-F1 (threshold 0.3): 0.4754
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.95s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.95s/it]
+saved best model
+epoch 4 step 0 / 1357 loss 0.0571
+epoch 4 step 200 / 1357 loss 0.0784
+epoch 4 step 400 / 1357 loss 0.0854
+epoch 4 step 600 / 1357 loss 0.0539
+epoch 4 step 800 / 1357 loss 0.0381
+epoch 4 step 1000 / 1357 loss 0.0716
+epoch 4 step 1200 / 1357 loss 0.0545
+=== epoch 4 val macro-F1 (threshold 0.3): 0.4743
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 2862.07it/s]
+Best temperature: 1.0
+{
+  "base_model": "FacebookAI/roberta-base",
+  "parameters_millions": 124.7,
+  "temperature": 0.9999999999999999,
+  "threshold": 0.30000000000000004,
+  "test_macro_f1_28": 0.47153971131454375,
+  "test_micro_f1_28": 0.6013447155699932,
+  "test_macro_f1_ekman7": 0.6399988046295643,
+  "ece_before_calibration": 0.003959458958327519,
+  "ece_after_calibration": 0.003959458958327519,
+  "top1_accuracy_all": 0.634789017873595,
+  "top1_accuracy_confident_half": 0.7563582749723553,
+  "uncertainty_error_auroc": 0.6845701297160658
+}
+
+Sanity check:
+  I failed my exam and I feel awful -> disgust (0.53), annoyance (0.10), disappointment (0.09)
+  I'm so excited, I finally got the job! -> excitement (0.80), joy (0.16), surprise (0.08)
+  This keeps breaking and I am furious -> anger (0.78), annoyance (0.14), neutral (0.04)
+Done. Model saved to models/euno-1-emotion
+
+real	10m45.372s
+user	10m21.743s
+sys	0m7.825s

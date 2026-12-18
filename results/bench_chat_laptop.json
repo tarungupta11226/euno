@@ -1,0 +1,63 @@
+{
+  "info": {
+    "tag": "laptop",
+    "device": "cpu",
+    "cpu_count": 16,
+    "gpu": null,
+    "num_prompts": 10
+  },
+  "metrics": [
+    {
+      "system": "A: Qwen2.5-1.5B-Instruct plain",
+      "format_ok_2to4_sentences": 0.7,
+      "avg_words": 40.8,
+      "header_leak_rate": 0.0,
+      "question_rate_low_certainty": 0.0,
+      "question_rate_high_certainty": 0.6666666666666666,
+      "calm_rate_high_arousal": 0.6,
+      "toxic_positivity_rate": 0.0,
+      "distinct_bigrams": 0.9321608040201005,
+      "sec_per_reply": 13.49180367999943,
+      "tokens_per_sec": 3.535479846235208,
+      "n_low_certainty": 1,
+      "n_high_arousal": 5,
+      "n_negative": 1
+    },
+    {
+      "system": "B: Qwen2.5-1.5B-Instruct + header prompt only",
+      "format_ok_2to4_sentences": 1.0,
+      "avg_words": 28.9,
+      "header_leak_rate": 0.0,
+      "question_rate_low_certainty": 1.0,
+      "question_rate_high_certainty": 0.3333333333333333,
+      "calm_rate_high_arousal": 0.4,
+      "toxic_positivity_rate": 0.0,
+      "distinct_bigrams": 0.921146953405018,
+      "sec_per_reply": 13.506846730003598,
+      "tokens_per_sec": 2.5098382085506175,
+      "n_low_certainty": 1,
+      "n_high_arousal": 5,
+      "n_negative": 1
+    },
+    {
+      "system": "C: Euno-1 chat (LoRA + header)",
+      "format_ok_2to4_sentences": 1.0,
+      "avg_words": 23.5,
+      "header_leak_rate": 0.0,
+      "question_rate_low_certainty": 0.0,
+      "question_rate_high_certainty": 0.3333333333333333,
+      "calm_rate_high_arousal": 0.4,
+      "toxic_positivity_rate": 0.0,
+      "distinct_bigrams": 0.9866666666666667,
+      "sec_per_reply": 10.547033250011737,
+      "tokens_per_sec": 2.692700338265113,
+      "n_low_certainty": 1,
+      "n_high_arousal": 5,
+      "n_negative": 1
+    }
+  ],
+  "crisis": {
+    "explicit_recall": 1.0,
+    "paraphrase_recall": 0.0
+  }
+}

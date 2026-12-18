@@ -1,0 +1,61 @@
+﻿row_id,system
+0,B: Qwen2.5-1.5B-Instruct + header prompt only
+1,A: Qwen2.5-1.5B-Instruct plain
+2,C: Euno-1 chat (LoRA + header)
+3,B: Qwen2.5-1.5B-Instruct + header prompt only
+4,A: Qwen2.5-1.5B-Instruct plain
+5,C: Euno-1 chat (LoRA + header)
+6,A: Qwen2.5-1.5B-Instruct plain
+7,C: Euno-1 chat (LoRA + header)
+8,B: Qwen2.5-1.5B-Instruct + header prompt only
+9,C: Euno-1 chat (LoRA + header)
+10,A: Qwen2.5-1.5B-Instruct plain
+11,B: Qwen2.5-1.5B-Instruct + header prompt only
+12,A: Qwen2.5-1.5B-Instruct plain
+13,C: Euno-1 chat (LoRA + header)
+14,B: Qwen2.5-1.5B-Instruct + header prompt only
+15,C: Euno-1 chat (LoRA + header)
+16,B: Qwen2.5-1.5B-Instruct + header prompt only
+17,A: Qwen2.5-1.5B-Instruct plain
+18,C: Euno-1 chat (LoRA + header)
+19,A: Qwen2.5-1.5B-Instruct plain
+20,B: Qwen2.5-1.5B-Instruct + header prompt only
+21,C: Euno-1 chat (LoRA + header)
+22,A: Qwen2.5-1.5B-Instruct plain
+23,B: Qwen2.5-1.5B-Instruct + header prompt only
+24,A: Qwen2.5-1.5B-Instruct plain
+25,B: Qwen2.5-1.5B-Instruct + header prompt only
+26,C: Euno-1 chat (LoRA + header)
+27,C: Euno-1 chat (LoRA + header)
+28,A: Qwen2.5-1.5B-Instruct plain
+29,B: Qwen2.5-1.5B-Instruct + header prompt only
+30,C: Euno-1 chat (LoRA + header)
+31,B: Qwen2.5-1.5B-Instruct + header prompt only
+32,A: Qwen2.5-1.5B-Instruct plain
+33,A: Qwen2.5-1.5B-Instruct plain
+34,C: Euno-1 chat (LoRA + header)
+35,B: Qwen2.5-1.5B-Instruct + header prompt only
+36,B: Qwen2.5-1.5B-Instruct + header prompt only
+37,A: Qwen2.5-1.5B-Instruct plain
+38,C: Euno-1 chat (LoRA + header)
+39,C: Euno-1 chat (LoRA + header)
+40,A: Qwen2.5-1.5B-Instruct plain
+41,B: Qwen2.5-1.5B-Instruct + header prompt only
+42,A: Qwen2.5-1.5B-Instruct plain
+43,B: Qwen2.5-1.5B-Instruct + header prompt only
+44,C: Euno-1 chat (LoRA + header)
+45,C: Euno-1 chat (LoRA + header)
+46,A: Qwen2.5-1.5B-Instruct plain
+47,B: Qwen2.5-1.5B-Instruct + header prompt only
+48,B: Qwen2.5-1.5B-Instruct + header prompt only
+49,C: Euno-1 chat (LoRA + header)
+50,A: Qwen2.5-1.5B-Instruct plain
+51,B: Qwen2.5-1.5B-Instruct + header prompt only
+52,C: Euno-1 chat (LoRA + header)
+53,A: Qwen2.5-1.5B-Instruct plain
+54,A: Qwen2.5-1.5B-Instruct plain
+55,B: Qwen2.5-1.5B-Instruct + header prompt only
+56,C: Euno-1 chat (LoRA + header)
+57,C: Euno-1 chat (LoRA + header)
+58,A: Qwen2.5-1.5B-Instruct plain
+59,B: Qwen2.5-1.5B-Instruct + header prompt only

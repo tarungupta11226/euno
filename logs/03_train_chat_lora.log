@@ -1,0 +1,38 @@
+Usable training rows: 3993
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:03<17:44,  3.16s/it]Loading weights:  16%|█▌        | 53/338 [00:03<00:12, 22.68it/s]Loading weights:  24%|██▍       | 81/338 [00:03<00:07, 34.67it/s]Loading weights:  30%|███       | 102/338 [00:03<00:05, 42.41it/s]Loading weights:  35%|███▍      | 118/338 [00:03<00:04, 50.80it/s]Loading weights:  39%|███▉      | 133/338 [00:04<00:04, 42.62it/s]Loading weights:  43%|████▎     | 144/338 [00:04<00:04, 40.77it/s]Loading weights:  45%|████▌     | 153/338 [00:05<00:05, 35.48it/s]Loading weights:  47%|████▋     | 160/338 [00:05<00:05, 35.59it/s]Loading weights:  49%|████▉     | 166/338 [00:05<00:04, 38.18it/s]Loading weights:  51%|█████     | 172/338 [00:05<00:04, 35.57it/s]Loading weights:  52%|█████▏    | 177/338 [00:05<00:04, 32.76it/s]Loading weights:  54%|█████▍    | 183/338 [00:05<00:04, 35.92it/s]Loading weights:  56%|█████▌    | 188/338 [00:06<00:04, 31.77it/s]Loading weights:  58%|█████▊    | 195/338 [00:06<00:04, 32.69it/s]Loading weights:  59%|█████▉    | 199/338 [00:06<00:05, 27.75it/s]Loading weights:  62%|██████▏   | 208/338 [00:06<00:03, 32.55it/s]Loading weights:  63%|██████▎   | 212/338 [00:06<00:03, 33.56it/s]Loading weights:  65%|██████▍   | 219/338 [00:07<00:03, 34.08it/s]Loading weights:  66%|██████▌   | 223/338 [00:07<00:03, 28.79it/s]Loading weights:  69%|██████▊   | 232/338 [00:07<00:03, 32.72it/s]Loading weights:  72%|███████▏  | 243/338 [00:07<00:02, 34.21it/s]Loading weights:  73%|███████▎  | 247/338 [00:08<00:03, 29.64it/s]Loading weights:  75%|███████▌  | 255/338 [00:08<00:02, 37.59it/s]Loading weights:  77%|███████▋  | 260/338 [00:08<00:02, 32.69it/s]Loading weights:  79%|███████▉  | 267/338 [00:08<00:02, 32.89it/s]Loading weights:  80%|████████  | 271/338 [00:08<00:02, 28.49it/s]Loading weights:  83%|████████▎ | 279/338 [00:08<00:01, 37.11it/s]Loading weights:  84%|████████▍ | 284/338 [00:09<00:01, 32.14it/s]Loading weights:  86%|████████▌ | 291/338 [00:09<00:01, 32.95it/s]Loading weights:  87%|████████▋ | 295/338 [00:09<00:01, 28.03it/s]Loading weights:  90%|████████▉ | 303/338 [00:09<00:00, 36.96it/s]Loading weights:  91%|█████████ | 308/338 [00:09<00:00, 32.08it/s]Loading weights:  93%|█████████▎| 315/338 [00:10<00:00, 32.80it/s]Loading weights:  94%|█████████▍| 319/338 [00:10<00:00, 28.04it/s]Loading weights:  97%|█████████▋| 327/338 [00:10<00:00, 37.22it/s]Loading weights:  98%|█████████▊| 332/338 [00:10<00:00, 32.12it/s]Loading weights: 100%|██████████| 338/338 [00:10<00:00, 31.82it/s]
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3204: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/peft/import_utils.py:195: UserWarning: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported. torchao support in PEFT is disabled; if you want to use a torchao-quantized model with PEFT, please upgrade torchao.
+  warnings.warn(
+trainable params: 18,464,768 || all params: 1,562,179,072 || trainable%: 1.1820
+epoch 1 step 20 / 237 loss 1.8803
+epoch 1 step 40 / 237 loss 1.497
+epoch 1 step 60 / 237 loss 1.2589
+epoch 1 step 80 / 237 loss 1.5293
+epoch 1 step 100 / 237 loss 1.5102
+epoch 1 step 120 / 237 loss 1.5749
+epoch 1 step 140 / 237 loss 1.8684
+epoch 1 step 160 / 237 loss 1.3429
+epoch 1 step 180 / 237 loss 1.5415
+epoch 1 step 200 / 237 loss 1.1157
+epoch 1 step 220 / 237 loss 1.6587
+=== epoch 1 validation loss: 1.375
+saved best LoRA adapter to models/euno-1-chat-lora
+epoch 2 step 20 / 237 loss 0.7436
+epoch 2 step 40 / 237 loss 0.989
+epoch 2 step 60 / 237 loss 0.8741
+epoch 2 step 80 / 237 loss 0.8601
+epoch 2 step 100 / 237 loss 0.9994
+epoch 2 step 120 / 237 loss 1.2222
+epoch 2 step 140 / 237 loss 0.8965
+epoch 2 step 160 / 237 loss 1.0628
+epoch 2 step 180 / 237 loss 1.1328
+epoch 2 step 200 / 237 loss 0.9579
+epoch 2 step 220 / 237 loss 0.9907
+=== epoch 2 validation loss: 1.3872
+Done. Best validation loss: 1.375
+
+real	25m39.422s
+user	21m36.326s
+sys	3m31.725s

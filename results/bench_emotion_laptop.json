@@ -1,0 +1,54 @@
+{
+  "info": {
+    "tag": "laptop",
+    "latency_only": true,
+    "device": "cpu",
+    "cpu_count": 16,
+    "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "torch": "2.16.0+cpu",
+    "gpu": null
+  },
+  "rows": [
+    {
+      "name": "Euno-1 emotion (ours)",
+      "params_m": 124.7,
+      "latency_ms": 33.5
+    },
+    {
+      "name": "SamLowe/roberta-base-go_emotions",
+      "params_m": 124.7,
+      "latency_ms": 24.9
+    }
+  ],
+  "per_class": {},
+  "label_names": [
+    "admiration",
+    "amusement",
+    "anger",
+    "annoyance",
+    "approval",
+    "caring",
+    "confusion",
+    "curiosity",
+    "desire",
+    "disappointment",
+    "disapproval",
+    "disgust",
+    "embarrassment",
+    "excitement",
+    "fear",
+    "gratitude",
+    "grief",
+    "joy",
+    "love",
+    "nervousness",
+    "optimism",
+    "pride",
+    "realization",
+    "relief",
+    "remorse",
+    "sadness",
+    "surprise",
+    "neutral"
+  ]
+}

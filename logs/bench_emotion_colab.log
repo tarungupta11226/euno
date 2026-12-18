@@ -1,0 +1,11 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+done: TF-IDF + Logistic Regression
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  30%|███       | 61/201 [00:00<00:00, 607.41it/s]Loading weights:  62%|██████▏   | 124/201 [00:00<00:00, 606.90it/s]Loading weights:  96%|█████████▌| 192/201 [00:00<00:00, 631.75it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 638.07it/s]
+done: Euno-1 emotion (ours)
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 3910.44it/s]
+done: SamLowe/roberta-base-go_emotions
+Saved results/bench_emotion_colab.md/.json and charts
+
+real	1m42.203s
+user	1m35.421s
+sys	0m4.642s

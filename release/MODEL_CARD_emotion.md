@@ -21,12 +21,15 @@ Multi-label emotion classifier (28 GoEmotions labels) fine-tuned from RoBERTa-ba
 ## Results (GoEmotions test set)
 See the GitHub REPORT.md for the full benchmark against baselines.
 
+## Results (GoEmotions test set)
+See the GitHub REPORT.md for the full benchmark against baselines.
+
 | Metric | Value |
 |---|---|
-| 28-label macro-F1 | FILL |
-| 28-label micro-F1 | FILL |
-| 7-class (Ekman) macro-F1 | FILL |
-| ECE after calibration | FILL |
+| 28-label macro-F1 | 0.472 (tuned @ 0.30; 0.437 @ 0.50) |
+| 28-label micro-F1 | 0.601 |
+| 7-class (Ekman) macro-F1 | 0.640 |
+| ECE after calibration | 0.004 |
 
 `euno_meta.json` holds the calibration temperature and decision threshold used by the Euno code.
 

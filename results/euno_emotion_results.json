@@ -1,0 +1,14 @@
+{
+  "base_model": "FacebookAI/roberta-base",
+  "parameters_millions": 124.7,
+  "temperature": 0.9999999999999999,
+  "threshold": 0.30000000000000004,
+  "test_macro_f1_28": 0.47153971131454375,
+  "test_micro_f1_28": 0.6013447155699932,
+  "test_macro_f1_ekman7": 0.6399988046295643,
+  "ece_before_calibration": 0.003959458958327519,
+  "ece_after_calibration": 0.003959458958327519,
+  "top1_accuracy_all": 0.634789017873595,
+  "top1_accuracy_confident_half": 0.7563582749723553,
+  "uncertainty_error_auroc": 0.6845701297160658
+}

@@ -1,0 +1,31 @@
+﻿row_id,system
+0,B: Qwen2.5-1.5B-Instruct + header prompt only
+1,A: Qwen2.5-1.5B-Instruct plain
+2,C: Euno-1 chat (LoRA + header)
+3,B: Qwen2.5-1.5B-Instruct + header prompt only
+4,A: Qwen2.5-1.5B-Instruct plain
+5,C: Euno-1 chat (LoRA + header)
+6,A: Qwen2.5-1.5B-Instruct plain
+7,C: Euno-1 chat (LoRA + header)
+8,B: Qwen2.5-1.5B-Instruct + header prompt only
+9,C: Euno-1 chat (LoRA + header)
+10,A: Qwen2.5-1.5B-Instruct plain
+11,B: Qwen2.5-1.5B-Instruct + header prompt only
+12,A: Qwen2.5-1.5B-Instruct plain
+13,C: Euno-1 chat (LoRA + header)
+14,B: Qwen2.5-1.5B-Instruct + header prompt only
+15,C: Euno-1 chat (LoRA + header)
+16,B: Qwen2.5-1.5B-Instruct + header prompt only
+17,A: Qwen2.5-1.5B-Instruct plain
+18,C: Euno-1 chat (LoRA + header)
+19,A: Qwen2.5-1.5B-Instruct plain
+20,B: Qwen2.5-1.5B-Instruct + header prompt only
+21,C: Euno-1 chat (LoRA + header)
+22,A: Qwen2.5-1.5B-Instruct plain
+23,B: Qwen2.5-1.5B-Instruct + header prompt only
+24,A: Qwen2.5-1.5B-Instruct plain
+25,B: Qwen2.5-1.5B-Instruct + header prompt only
+26,C: Euno-1 chat (LoRA + header)
+27,C: Euno-1 chat (LoRA + header)
+28,A: Qwen2.5-1.5B-Instruct plain
+29,B: Qwen2.5-1.5B-Instruct + header prompt only

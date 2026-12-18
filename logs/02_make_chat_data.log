@@ -1,0 +1,364 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Selected candidate pool: 6400 target clean replies: 4000
+Already generated: 0
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:04<24:16,  4.31s/it]Loading weights:   1%|          | 2/339 [00:08<24:13,  4.31s/it]Loading weights:   1%|          | 4/339 [00:09<10:04,  1.81s/it]Loading weights:   1%|▏         | 5/339 [00:09<07:46,  1.40s/it]Loading weights:   2%|▏         | 6/339 [00:10<06:14,  1.12s/it]Loading weights:   3%|▎         | 10/339 [00:10<02:20,  2.35it/s]Loading weights:   4%|▎         | 12/339 [00:10<01:41,  3.24it/s]Loading weights:   5%|▍         | 16/339 [00:11<01:14,  4.36it/s]Loading weights:   5%|▌         | 18/339 [00:12<01:37,  3.31it/s]Loading weights:   6%|▋         | 22/339 [00:12<00:59,  5.35it/s]Loading weights:   8%|▊         | 26/339 [00:12<00:39,  7.84it/s]Loading weights:   9%|▊         | 29/339 [00:12<00:42,  7.33it/s]Loading weights:  12%|█▏        | 40/339 [00:12<00:18, 15.81it/s]Loading weights:  13%|█▎        | 44/339 [00:13<00:16, 17.56it/s]Loading weights:  16%|█▌        | 53/339 [00:13<00:11, 25.77it/s]Loading weights:  19%|█▉        | 64/339 [00:13<00:07, 36.79it/s]Loading weights:  21%|██        | 70/339 [00:13<00:06, 39.94it/s]Loading weights:  22%|██▏       | 76/339 [00:13<00:10, 25.05it/s]Loading weights:  24%|██▍       | 81/339 [00:15<00:21, 11.96it/s]Loading weights:  26%|██▌       | 88/339 [00:15<00:20, 12.20it/s]Loading weights:  27%|██▋       | 91/339 [00:16<00:31,  7.77it/s]Loading weights:  28%|██▊       | 94/339 [00:16<00:27,  8.97it/s]Loading weights:  29%|██▊       | 97/339 [00:16<00:23, 10.52it/s]Loading weights:  29%|██▉       | 100/339 [00:17<00:28,  8.51it/s]Loading weights:  30%|███       | 102/339 [00:18<00:46,  5.07it/s]Loading weights:  31%|███▏      | 106/339 [00:18<00:32,  7.17it/s]Loading weights:  32%|███▏      | 108/339 [00:18<00:28,  8.17it/s]Loading weights:  33%|███▎      | 112/339 [00:19<00:29,  7.71it/s]Loading weights:  34%|███▎      | 114/339 [00:20<00:48,  4.68it/s]Loading weights:  35%|███▍      | 118/339 [00:20<00:32,  6.88it/s]Loading weights:  35%|███▌      | 120/339 [00:20<00:27,  7.96it/s]Loading weights:  37%|███▋      | 124/339 [00:21<00:27,  7.70it/s]Loading weights:  37%|███▋      | 126/339 [00:22<00:45,  4.65it/s]Loading weights:  38%|███▊      | 130/339 [00:22<00:30,  6.91it/s]Loading weights:  39%|███▉      | 132/339 [00:22<00:25,  8.02it/s]Loading weights:  40%|████      | 136/339 [00:23<00:26,  7.74it/s]Loading weights:  41%|████      | 138/339 [00:24<00:44,  4.56it/s]Loading weights:  42%|████▏     | 142/339 [00:24<00:29,  6.78it/s]Loading weights:  43%|████▎     | 146/339 [00:24<00:20,  9.49it/s]Loading weights:  44%|████▍     | 149/339 [00:25<00:33,  5.72it/s]Loading weights:  45%|████▍     | 151/339 [00:25<00:36,  5.15it/s]Loading weights:  45%|████▌     | 154/339 [00:26<00:26,  6.86it/s]Loading weights:  47%|████▋     | 158/339 [00:26<00:18,  9.76it/s]Loading weights:  47%|████▋     | 161/339 [00:27<00:31,  5.73it/s]Loading weights:  48%|████▊     | 163/339 [00:27<00:34,  5.13it/s]Loading weights:  49%|████▉     | 166/339 [00:27<00:25,  6.88it/s]Loading weights:  50%|████▉     | 168/339 [00:28<00:21,  8.09it/s]Loading weights:  51%|█████     | 172/339 [00:28<00:21,  7.67it/s]Loading weights:  51%|█████▏    | 174/339 [00:29<00:36,  4.56it/s]Loading weights:  53%|█████▎    | 178/339 [00:29<00:23,  6.88it/s]Loading weights:  54%|█████▎    | 182/339 [00:29<00:16,  9.66it/s]Loading weights:  55%|█████▍    | 185/339 [00:30<00:26,  5.72it/s]Loading weights:  55%|█████▌    | 187/339 [00:31<00:29,  5.13it/s]Loading weights:  56%|█████▌    | 190/339 [00:31<00:21,  6.83it/s]Loading weights:  57%|█████▋    | 192/339 [00:31<00:18,  8.03it/s]Loading weights:  58%|█████▊    | 196/339 [00:32<00:18,  7.70it/s]Loading weights:  58%|█████▊    | 198/339 [00:33<00:30,  4.58it/s]Loading weights:  60%|█████▉    | 202/339 [00:33<00:19,  6.90it/s]Loading weights:  61%|██████    | 206/339 [00:33<00:13,  9.67it/s]Loading weights:  62%|██████▏   | 209/339 [00:34<00:22,  5.79it/s]Loading weights:  62%|██████▏   | 211/339 [00:35<00:24,  5.18it/s]Loading weights:  63%|██████▎   | 214/339 [00:35<00:18,  6.90it/s]Loading weights:  64%|██████▎   | 216/339 [00:35<00:15,  8.09it/s]Loading weights:  65%|██████▍   | 220/339 [00:35<00:15,  7.67it/s]Loading weights:  65%|██████▌   | 222/339 [00:37<00:26,  4.45it/s]Loading weights:  67%|██████▋   | 226/339 [00:37<00:16,  6.69it/s]Loading weights:  67%|██████▋   | 228/339 [00:37<00:14,  7.77it/s]Loading weights:  68%|██████▊   | 232/339 [00:37<00:14,  7.55it/s]Loading weights:  69%|██████▉   | 234/339 [00:38<00:23,  4.55it/s]Loading weights:  70%|███████   | 238/339 [00:39<00:14,  6.80it/s]Loading weights:  71%|███████   | 240/339 [00:39<00:12,  7.90it/s]Loading weights:  72%|███████▏  | 244/339 [00:39<00:12,  7.60it/s]Loading weights:  73%|███████▎  | 246/339 [00:40<00:20,  4.58it/s]Loading weights:  74%|███████▎  | 250/339 [00:40<00:13,  6.82it/s]Loading weights:  74%|███████▍  | 252/339 [00:41<00:10,  7.92it/s]Loading weights:  76%|███████▌  | 256/339 [00:41<00:10,  7.61it/s]Loading weights:  76%|███████▌  | 258/339 [00:42<00:17,  4.59it/s]Loading weights:  77%|███████▋  | 262/339 [00:42<00:11,  6.84it/s]Loading weights:  78%|███████▊  | 264/339 [00:42<00:09,  7.93it/s]Loading weights:  79%|███████▉  | 268/339 [00:43<00:09,  7.68it/s]Loading weights:  80%|███████▉  | 270/339 [00:44<00:15,  4.54it/s]Loading weights:  81%|████████  | 274/339 [00:44<00:09,  6.75it/s]Loading weights:  81%|████████▏ | 276/339 [00:44<00:08,  7.84it/s]Loading weights:  83%|████████▎ | 280/339 [00:45<00:07,  7.59it/s]Loading weights:  83%|████████▎ | 282/339 [00:46<00:12,  4.59it/s]Loading weights:  84%|████████▍ | 286/339 [00:46<00:07,  6.85it/s]Loading weights:  86%|████████▌ | 290/339 [00:46<00:05,  9.56it/s]Loading weights:  86%|████████▋ | 293/339 [00:47<00:08,  5.74it/s]Loading weights:  87%|████████▋ | 295/339 [00:48<00:08,  5.15it/s]Loading weights:  88%|████████▊ | 298/339 [00:48<00:05,  6.84it/s]Loading weights:  88%|████████▊ | 300/339 [00:48<00:04,  7.87it/s]Loading weights:  90%|████████▉ | 304/339 [00:49<00:04,  7.44it/s]Loading weights:  90%|█████████ | 306/339 [00:50<00:07,  4.42it/s]Loading weights:  91%|█████████▏| 310/339 [00:50<00:04,  6.67it/s]Loading weights:  92%|█████████▏| 312/339 [00:50<00:03,  7.74it/s]Loading weights:  93%|█████████▎| 316/339 [00:50<00:03,  7.38it/s]Loading weights:  94%|█████████▍| 318/339 [00:52<00:04,  4.44it/s]Loading weights:  95%|█████████▍| 322/339 [00:52<00:02,  6.64it/s]Loading weights:  96%|█████████▌| 324/339 [00:52<00:01,  7.70it/s]Loading weights:  97%|█████████▋| 328/339 [00:52<00:01,  7.43it/s]Loading weights:  97%|█████████▋| 330/339 [00:53<00:02,  4.49it/s]Loading weights:  99%|█████████▊| 334/339 [00:54<00:00,  6.71it/s]Loading weights:  99%|█████████▉| 336/339 [00:54<00:00,  7.79it/s]Loading weights: 100%|██████████| 339/339 [00:54<00:00,  6.26it/s]
+kept 12 / 4000 (filtered 0)
+kept 22 / 4000 (filtered 2)
+kept 34 / 4000 (filtered 2)
+kept 45 / 4000 (filtered 3)
+kept 55 / 4000 (filtered 5)
+kept 67 / 4000 (filtered 5)
+kept 78 / 4000 (filtered 6)
+kept 88 / 4000 (filtered 8)
+kept 98 / 4000 (filtered 10)
+kept 110 / 4000 (filtered 10)
+kept 122 / 4000 (filtered 10)
+kept 133 / 4000 (filtered 11)
+kept 144 / 4000 (filtered 12)
+kept 155 / 4000 (filtered 13)
+kept 166 / 4000 (filtered 14)
+kept 177 / 4000 (filtered 15)
+kept 187 / 4000 (filtered 17)
+kept 198 / 4000 (filtered 18)
+kept 208 / 4000 (filtered 20)
+kept 219 / 4000 (filtered 21)
+kept 229 / 4000 (filtered 23)
+kept 241 / 4000 (filtered 23)
+kept 252 / 4000 (filtered 24)
+kept 264 / 4000 (filtered 24)
+kept 276 / 4000 (filtered 24)
+kept 288 / 4000 (filtered 24)
+kept 300 / 4000 (filtered 24)
+kept 312 / 4000 (filtered 24)
+kept 324 / 4000 (filtered 24)
+kept 336 / 4000 (filtered 24)
+kept 347 / 4000 (filtered 25)
+kept 359 / 4000 (filtered 25)
+kept 370 / 4000 (filtered 26)
+kept 382 / 4000 (filtered 26)
+kept 394 / 4000 (filtered 26)
+kept 406 / 4000 (filtered 26)
+kept 417 / 4000 (filtered 27)
+kept 429 / 4000 (filtered 27)
+kept 439 / 4000 (filtered 29)
+kept 449 / 4000 (filtered 31)
+kept 460 / 4000 (filtered 32)
+kept 471 / 4000 (filtered 33)
+kept 483 / 4000 (filtered 33)
+kept 494 / 4000 (filtered 34)
+kept 505 / 4000 (filtered 35)
+kept 517 / 4000 (filtered 35)
+kept 528 / 4000 (filtered 36)
+[W1218 07:14:29.024097201 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 654311424 bytes (free: 587005952, total: 15637086208).
+kept 540 / 4000 (filtered 36)
+kept 552 / 4000 (filtered 36)
+kept 563 / 4000 (filtered 37)
+kept 575 / 4000 (filtered 37)
+kept 585 / 4000 (filtered 39)
+kept 596 / 4000 (filtered 40)
+kept 608 / 4000 (filtered 40)
+kept 619 / 4000 (filtered 41)
+kept 631 / 4000 (filtered 41)
+kept 643 / 4000 (filtered 41)
+kept 655 / 4000 (filtered 41)
+kept 665 / 4000 (filtered 43)
+kept 676 / 4000 (filtered 44)
+kept 687 / 4000 (filtered 45)
+kept 698 / 4000 (filtered 46)
+kept 709 / 4000 (filtered 47)
+kept 720 / 4000 (filtered 48)
+kept 732 / 4000 (filtered 48)
+kept 744 / 4000 (filtered 48)
+kept 755 / 4000 (filtered 49)
+kept 766 / 4000 (filtered 50)
+kept 776 / 4000 (filtered 52)
+kept 788 / 4000 (filtered 52)
+kept 800 / 4000 (filtered 52)
+kept 810 / 4000 (filtered 54)
+kept 822 / 4000 (filtered 54)
+kept 834 / 4000 (filtered 54)
+kept 845 / 4000 (filtered 55)
+kept 856 / 4000 (filtered 56)
+kept 866 / 4000 (filtered 58)
+kept 877 / 4000 (filtered 59)
+kept 889 / 4000 (filtered 59)
+kept 901 / 4000 (filtered 59)
+kept 913 / 4000 (filtered 59)
+kept 924 / 4000 (filtered 60)
+kept 935 / 4000 (filtered 61)
+kept 946 / 4000 (filtered 62)
+kept 957 / 4000 (filtered 63)
+kept 969 / 4000 (filtered 63)
+kept 980 / 4000 (filtered 64)
+kept 992 / 4000 (filtered 64)
+kept 1002 / 4000 (filtered 66)
+kept 1012 / 4000 (filtered 68)
+kept 1023 / 4000 (filtered 69)
+kept 1033 / 4000 (filtered 71)
+kept 1044 / 4000 (filtered 72)
+kept 1055 / 4000 (filtered 73)
+kept 1066 / 4000 (filtered 74)
+kept 1077 / 4000 (filtered 75)
+kept 1089 / 4000 (filtered 75)
+kept 1101 / 4000 (filtered 75)
+kept 1112 / 4000 (filtered 76)
+kept 1124 / 4000 (filtered 76)
+kept 1136 / 4000 (filtered 76)
+kept 1148 / 4000 (filtered 76)
+kept 1159 / 4000 (filtered 77)
+kept 1171 / 4000 (filtered 77)
+kept 1183 / 4000 (filtered 77)
+kept 1194 / 4000 (filtered 78)
+kept 1205 / 4000 (filtered 79)
+kept 1216 / 4000 (filtered 80)
+kept 1228 / 4000 (filtered 80)
+kept 1239 / 4000 (filtered 81)
+kept 1251 / 4000 (filtered 81)
+kept 1262 / 4000 (filtered 82)
+kept 1273 / 4000 (filtered 83)
+kept 1285 / 4000 (filtered 83)
+kept 1295 / 4000 (filtered 85)
+kept 1306 / 4000 (filtered 86)
+kept 1318 / 4000 (filtered 86)
+kept 1329 / 4000 (filtered 87)
+kept 1339 / 4000 (filtered 89)
+kept 1350 / 4000 (filtered 90)
+kept 1362 / 4000 (filtered 90)
+kept 1373 / 4000 (filtered 91)
+kept 1385 / 4000 (filtered 91)
+kept 1397 / 4000 (filtered 91)
+kept 1408 / 4000 (filtered 92)
+kept 1420 / 4000 (filtered 92)
+kept 1431 / 4000 (filtered 93)
+kept 1443 / 4000 (filtered 93)
+kept 1455 / 4000 (filtered 93)
+kept 1466 / 4000 (filtered 94)
+kept 1478 / 4000 (filtered 94)
+kept 1487 / 4000 (filtered 97)
+kept 1499 / 4000 (filtered 97)
+kept 1510 / 4000 (filtered 98)
+kept 1522 / 4000 (filtered 98)
+kept 1533 / 4000 (filtered 99)
+kept 1544 / 4000 (filtered 100)
+kept 1555 / 4000 (filtered 101)
+kept 1567 / 4000 (filtered 101)
+kept 1577 / 4000 (filtered 103)
+kept 1588 / 4000 (filtered 104)
+kept 1600 / 4000 (filtered 104)
+kept 1611 / 4000 (filtered 105)
+kept 1623 / 4000 (filtered 105)
+kept 1633 / 4000 (filtered 107)
+kept 1644 / 4000 (filtered 108)
+kept 1656 / 4000 (filtered 108)
+kept 1668 / 4000 (filtered 108)
+kept 1679 / 4000 (filtered 109)
+kept 1690 / 4000 (filtered 110)
+kept 1702 / 4000 (filtered 110)
+kept 1713 / 4000 (filtered 111)
+kept 1724 / 4000 (filtered 112)
+kept 1736 / 4000 (filtered 112)
+kept 1747 / 4000 (filtered 113)
+kept 1758 / 4000 (filtered 114)
+kept 1769 / 4000 (filtered 115)
+kept 1781 / 4000 (filtered 115)
+kept 1793 / 4000 (filtered 115)
+kept 1805 / 4000 (filtered 115)
+kept 1816 / 4000 (filtered 116)
+kept 1825 / 4000 (filtered 119)
+kept 1836 / 4000 (filtered 120)
+kept 1847 / 4000 (filtered 121)
+kept 1859 / 4000 (filtered 121)
+kept 1870 / 4000 (filtered 122)
+kept 1881 / 4000 (filtered 123)
+kept 1893 / 4000 (filtered 123)
+kept 1905 / 4000 (filtered 123)
+kept 1917 / 4000 (filtered 123)
+kept 1929 / 4000 (filtered 123)
+kept 1939 / 4000 (filtered 125)
+kept 1950 / 4000 (filtered 126)
+kept 1962 / 4000 (filtered 126)
+kept 1974 / 4000 (filtered 126)
+kept 1985 / 4000 (filtered 127)
+kept 1994 / 4000 (filtered 130)
+kept 2005 / 4000 (filtered 131)
+kept 2016 / 4000 (filtered 132)
+kept 2027 / 4000 (filtered 133)
+kept 2039 / 4000 (filtered 133)
+kept 2051 / 4000 (filtered 133)
+kept 2060 / 4000 (filtered 136)
+kept 2072 / 4000 (filtered 136)
+kept 2083 / 4000 (filtered 137)
+kept 2095 / 4000 (filtered 137)
+kept 2107 / 4000 (filtered 137)
+kept 2119 / 4000 (filtered 137)
+kept 2131 / 4000 (filtered 137)
+kept 2142 / 4000 (filtered 138)
+kept 2154 / 4000 (filtered 138)
+kept 2164 / 4000 (filtered 140)
+kept 2176 / 4000 (filtered 140)
+kept 2188 / 4000 (filtered 140)
+kept 2199 / 4000 (filtered 141)
+kept 2210 / 4000 (filtered 142)
+kept 2222 / 4000 (filtered 142)
+kept 2234 / 4000 (filtered 142)
+kept 2246 / 4000 (filtered 142)
+kept 2258 / 4000 (filtered 142)
+kept 2270 / 4000 (filtered 142)
+kept 2280 / 4000 (filtered 144)
+kept 2292 / 4000 (filtered 144)
+kept 2304 / 4000 (filtered 144)
+kept 2316 / 4000 (filtered 144)
+kept 2328 / 4000 (filtered 144)
+kept 2339 / 4000 (filtered 145)
+kept 2348 / 4000 (filtered 148)
+kept 2359 / 4000 (filtered 149)
+kept 2370 / 4000 (filtered 150)
+kept 2382 / 4000 (filtered 150)
+kept 2393 / 4000 (filtered 151)
+kept 2404 / 4000 (filtered 152)
+kept 2415 / 4000 (filtered 153)
+kept 2427 / 4000 (filtered 153)
+kept 2437 / 4000 (filtered 155)
+kept 2449 / 4000 (filtered 155)
+kept 2459 / 4000 (filtered 157)
+kept 2471 / 4000 (filtered 157)
+kept 2482 / 4000 (filtered 158)
+kept 2494 / 4000 (filtered 158)
+kept 2506 / 4000 (filtered 158)
+kept 2517 / 4000 (filtered 159)
+kept 2528 / 4000 (filtered 160)
+kept 2539 / 4000 (filtered 161)
+kept 2551 / 4000 (filtered 161)
+kept 2563 / 4000 (filtered 161)
+kept 2574 / 4000 (filtered 162)
+kept 2586 / 4000 (filtered 162)
+kept 2597 / 4000 (filtered 163)
+kept 2607 / 4000 (filtered 165)
+kept 2619 / 4000 (filtered 165)
+kept 2629 / 4000 (filtered 167)
+kept 2640 / 4000 (filtered 168)
+kept 2652 / 4000 (filtered 168)
+kept 2664 / 4000 (filtered 168)
+kept 2676 / 4000 (filtered 168)
+kept 2688 / 4000 (filtered 168)
+kept 2700 / 4000 (filtered 168)
+kept 2712 / 4000 (filtered 168)
+kept 2724 / 4000 (filtered 168)
+kept 2736 / 4000 (filtered 168)
+kept 2747 / 4000 (filtered 169)
+kept 2759 / 4000 (filtered 169)
+kept 2771 / 4000 (filtered 169)
+kept 2783 / 4000 (filtered 169)
+kept 2795 / 4000 (filtered 169)
+kept 2806 / 4000 (filtered 170)
+kept 2817 / 4000 (filtered 171)
+kept 2829 / 4000 (filtered 171)
+kept 2841 / 4000 (filtered 171)
+kept 2852 / 4000 (filtered 172)
+kept 2863 / 4000 (filtered 173)
+kept 2873 / 4000 (filtered 175)
+kept 2884 / 4000 (filtered 176)
+kept 2896 / 4000 (filtered 176)
+kept 2908 / 4000 (filtered 176)
+kept 2918 / 4000 (filtered 178)
+kept 2929 / 4000 (filtered 179)
+kept 2940 / 4000 (filtered 180)
+kept 2952 / 4000 (filtered 180)
+kept 2962 / 4000 (filtered 182)
+kept 2974 / 4000 (filtered 182)
+kept 2984 / 4000 (filtered 184)
+kept 2996 / 4000 (filtered 184)
+kept 3007 / 4000 (filtered 185)
+kept 3018 / 4000 (filtered 186)
+kept 3029 / 4000 (filtered 187)
+kept 3041 / 4000 (filtered 187)
+kept 3051 / 4000 (filtered 189)
+kept 3063 / 4000 (filtered 189)
+kept 3074 / 4000 (filtered 190)
+kept 3086 / 4000 (filtered 190)
+kept 3097 / 4000 (filtered 191)
+kept 3109 / 4000 (filtered 191)
+kept 3120 / 4000 (filtered 192)
+kept 3132 / 4000 (filtered 192)
+kept 3144 / 4000 (filtered 192)
+kept 3156 / 4000 (filtered 192)
+kept 3167 / 4000 (filtered 193)
+kept 3179 / 4000 (filtered 193)
+kept 3190 / 4000 (filtered 194)
+kept 3201 / 4000 (filtered 195)
+kept 3211 / 4000 (filtered 197)
+kept 3222 / 4000 (filtered 198)
+kept 3234 / 4000 (filtered 198)
+kept 3246 / 4000 (filtered 198)
+kept 3258 / 4000 (filtered 198)
+kept 3269 / 4000 (filtered 199)
+kept 3281 / 4000 (filtered 199)
+kept 3291 / 4000 (filtered 201)
+kept 3303 / 4000 (filtered 201)
+kept 3314 / 4000 (filtered 202)
+kept 3324 / 4000 (filtered 204)
+kept 3335 / 4000 (filtered 205)
+kept 3346 / 4000 (filtered 206)
+kept 3358 / 4000 (filtered 206)
+kept 3370 / 4000 (filtered 206)
+kept 3382 / 4000 (filtered 206)
+kept 3394 / 4000 (filtered 206)
+kept 3406 / 4000 (filtered 206)
+kept 3418 / 4000 (filtered 206)
+kept 3429 / 4000 (filtered 207)
+kept 3441 / 4000 (filtered 207)
+kept 3453 / 4000 (filtered 207)
+kept 3464 / 4000 (filtered 208)
+kept 3476 / 4000 (filtered 208)
+kept 3487 / 4000 (filtered 209)
+kept 3498 / 4000 (filtered 210)
+kept 3508 / 4000 (filtered 212)
+kept 3520 / 4000 (filtered 212)
+kept 3532 / 4000 (filtered 212)
+kept 3543 / 4000 (filtered 213)
+kept 3555 / 4000 (filtered 213)
+kept 3566 / 4000 (filtered 214)
+kept 3576 / 4000 (filtered 216)
+kept 3587 / 4000 (filtered 217)
+kept 3598 / 4000 (filtered 218)
+kept 3609 / 4000 (filtered 219)
+kept 3620 / 4000 (filtered 220)
+kept 3632 / 4000 (filtered 220)
+kept 3643 / 4000 (filtered 221)
+kept 3654 / 4000 (filtered 222)
+kept 3666 / 4000 (filtered 222)
+kept 3678 / 4000 (filtered 222)
+kept 3687 / 4000 (filtered 225)
+kept 3698 / 4000 (filtered 226)
+kept 3710 / 4000 (filtered 226)
+kept 3721 / 4000 (filtered 227)
+kept 3733 / 4000 (filtered 227)
+kept 3744 / 4000 (filtered 228)
+kept 3755 / 4000 (filtered 229)
+kept 3766 / 4000 (filtered 230)
+kept 3778 / 4000 (filtered 230)
+kept 3789 / 4000 (filtered 231)
+kept 3800 / 4000 (filtered 232)
+kept 3810 / 4000 (filtered 234)
+kept 3822 / 4000 (filtered 234)
+kept 3832 / 4000 (filtered 236)
+kept 3843 / 4000 (filtered 237)
+kept 3855 / 4000 (filtered 237)
+kept 3866 / 4000 (filtered 238)
+kept 3877 / 4000 (filtered 239)
+kept 3888 / 4000 (filtered 240)
+kept 3900 / 4000 (filtered 240)
+kept 3910 / 4000 (filtered 242)
+kept 3922 / 4000 (filtered 242)
+kept 3934 / 4000 (filtered 242)
+kept 3944 / 4000 (filtered 244)
+kept 3955 / 4000 (filtered 245)
+kept 3967 / 4000 (filtered 245)
+kept 3977 / 4000 (filtered 247)
+kept 3988 / 4000 (filtered 248)
+kept 4000 / 4000 (filtered 248)
+Done. Saved 4000 examples to data/chat_data.jsonl
+
+real	88m4.797s
+user	70m24.190s
+sys	16m16.911s
